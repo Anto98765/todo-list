@@ -1,0 +1,143 @@
+* {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(123, 217, 245);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+ul {
+    list-style: none;
+}
+
+button {
+    border: 1px solid rgba(255, 255, 255, 0.581);
+    border-radius: 25%;
+    outline-style: none;
+    background:none;
+    color: rgba(55, 55, 55, 0.8);
+}
+.container {
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.TodoList {
+    background-color: white;
+    margin-top: 25px;
+    height: 95vh;
+    width: 95vw;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.TodoList .head {
+    padding: 20px;
+}
+
+.TodoList .head button {
+    position: relative;
+    padding: 3px;
+    font-size: 25px;
+    margin-left: 10px;
+    border: 1px solid gray;
+    box-shadow: 0 0px 5px rgba(0, 0, 0, 0.5);
+}
+
+.TodoList .head button::before {
+    content: "|";
+    position: absolute;
+    right: -30px;
+    top: -8px;
+    font-size: 40px;
+    font-weight: 200;
+}
+
+.TodoList .head hr {
+    margin-top: 15px;
+}
+
+.TodoList ul li {
+    position: relative;
+    background-color: white;
+    padding: 10px;
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 0px 5px rgba(0, 0, 0, 0.4);
+    display: flex;
+    justify-content: left;
+}
+
+.TodoList ul li input{
+    position: relative;
+    margin-left: 6px;
+    margin-top: 7px;
+    appearance: none;
+    border: 1px solid rgba(55, 55, 55, 0.8);
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    outline: none;
+}
+
+.TodoList ul li input::before {
+    content: "|";
+    position: absolute;
+    right: -28px;
+    top: -14px;
+    font-size: 40px;
+    font-weight: 200;
+    color: rgba(55, 55, 55, 0.7);
+}
+
+.TodoList ul li input:checked {
+    background-color: rgba(139, 254, 148, 0.833);
+}
+
+.TodoList ul li input:checked ~ .content span {
+    text-decoration: line-through;
+    color: #2a2a2a75;
+}
+
+.TodoList ul li input:checked ~ .content p {
+    text-decoration: line-through;
+    color: #64646481;
+}
+
+.TodoList .list .content {
+    margin-left: 40px;
+}
+
+.TodoList .list .content span {
+    font-weight: 600;
+    font-size: 20px;
+    color: #2a2a2a;
+}
+
+.TodoList .list .content p {
+    margin-left: 10px;
+    color: #646464;
+}
+
+.TodoList ul li button {
+    position: absolute;
+    right: 10px;
+    padding: 2px 6px;
+    margin-top: 7px;
+    font-weight: bold;
+    background: none;
+}
